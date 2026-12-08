@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dual Shadows - Jake's Portfolio</title>
+    <link rel="shortcut icon" href="PhotosAndReels/Link Icons/websiteIcon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="project-page-style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="nav-container">
+        <nav>
+            <div class="identity">
+                <h1>Jake Baranowski</h1>
+                <h2>Gameplay Programmer</h2>
+            </div>
+
+            <ul>
+                <li><a href="https://jakecodesgames.com/">Home</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main>
+        <section id="Title">
+            <div class="work-media-container">
+                <div class="project-card">
+                    <img src="PhotosAndReels\Projects Photos\MCS-Preview_Img.png">
+                </div>
+            <div>
+                <h4>How I made a self hosted Java Edition Minecraft Server in 3 weekends </h4>
+                <p> and the steps I took to get there!</p>
+            </div>
+        </section>
+
+        <section id="Project Details">
+            <h2 class="section-title">Project Overview</h2>
+            <div class="basic-project-details">
+                <h3>Team Size - Him. (Me, Jake) </h3>
+            </div>
+            
+            <div class="basic-project-details">
+                <h3>Roles: Server Manager, Plugin Manager, Discord Manager</h3>
+            </div>
+
+            <div class="basic-project-details">
+                <h3>Project Time Frame: 3 weekends (August 2024 - April 2025)</h3>
+        </section>
+
+        <section id="my-work" class="work-section">
+            <h2 class="section-title">My Work</h2>
+
+            <!-- Destructible Environment Aspects -->
+            <div class="work-item" data-work-id="1">
+                <div class="work-header">
+                    <h3 class="work-title">Every Server Starts Needs Hardware</h3>
+                    <button class="expand-button" aria-label="Expand section">▼</button>
+                </div>
+
+                <div class="work-content">
+                    <div class="work-media-container">
+                        <div class="media-container">
+                             <!-- Can be replaced with Images as needed -->
+                            <img src="PhotosAndReels\Projects Photos\MCS_Harware_Preview.jpg">
+                            <p class="media-caption">Advancement made! Aquire Hardware</p>
+                        </div>
+
+                        <div class="work-description">
+                            <p>
+                                All severs need physical hardware, for me that meant finally taking my old laptop out of retirement and making use of it once more!
+                            </p>
+
+
+                            <p>
+                                Now there are several different ways you can run a server for minecraft, but if you're like me which is perhaps why your here, and want do it all yourself and have it be lowest cost, here your first small step:
+                            <p>
+                            
+                            <p>
+                                 You first delve into what you have vs. what is needed. My trusty ol' laptop boasts a i7-7700H, 16gb DDR4 SO-DIMM, a Radeon 550 4gb card, and lastly 1 TB of space, for what I want currently (a Small scale server for friends, 40-50 players)
+                                 Thats about what you need, but theres a lot that goes into doing so
+                            </p>
+
+                            <div class="work-skills">
+                                <span class="work-skill-tag">Minecraft: Java Edition</span>
+                                <span class="work-skill-tag">Hardware Research</span>
+                                <span class="work-skill-tag">Router + Network Management</span>
+                                <span class="work-skill-tag">.Bat</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- User Interfaces -->
+            <div class="work-item" data-work-id="2">
+                <div class="work-header">
+                    <h3 class="work-title">User Interfaces</h3>
+                    <button class="expand-button" aria-label="Expand section">▼</button>
+                </div>
+
+                <div class="work-content">
+                    <div class="work-media-container">
+                        <div class="media-container">
+                            <video 
+                                src="PhotosAndReels\Project Videos\PlayerHUD_Demo.mp4"
+                                autoplay
+                                controls
+                                class="media-content" 
+                                aria-label="Player HUD in Action"
+                            ></video>
+                            <p class="media-caption">Player HUD Demo</p>
+                        </div>
+                        <div class="work-description">
+                            <p>
+                                Throughout the development cycle, I collaborated with Drew Lounsbury, the team's UI Designer, to create a modular, player-focused HUD system. 
+                                We designed the HUD around user widgets, allowing distinct and freely transferable UI elements that corresponded to essential gameplay systems, 
+                                including Mana Charge, Ability Icons (which dynamically swapped based on the player's current combat Stance), 
+                                and Tutorial Prompts for guiding the player through the game's mechanics. I also implemented widgets from Unreal's
+                                Common UI plugin to allow for UI elements, such as Input Bindings, to dynamically update during gameplay based on the user's current controller device.
+                            </p>
+
+                            <div class="work-skills">
+                                <span class="work-skill-tag">Unreal Engine</span>
+                                <span class="work-skill-tag">UI/UX Design</span>
+                                <span class="work-skill-tag">User Widgets</span>
+                                <span class="work-skill-tag">Common UI Plugin</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tutorial System -->
+            <div class="work-item" data-work-id="3">
+                <div class="work-header">
+                    <h3 class="work-title">Tutorial System</h3>
+                    <button class="expand-button" aria-label="Expand section">▼</button>
+                </div>
+
+                <div class="work-content">
+                    <div class="work-media-container">
+                        <div class="media-container">
+                            <video 
+                                src="PhotosAndReels\Project Videos\TutorialPrompts_Demo.mp4"
+                                controls
+                                class="media-content" 
+                                aria-label="Tutorial system in action"
+                            ></video>
+                            <p class="media-caption">Tutorial system guides a new player.</p>
+                        </div>
+
+                        <div class="work-description">
+                            <p>
+                                Originally created in the first semester as a modular system where each instance acted autonomously and could be easily customized for different experiences, 
+                                I developed a Tutorial System Blueprint based on overlap trigger volumes that dilated time and prompted the Player with specific input actions to teach core 
+                                gameplay mechanics and controls. During the second semester of development, the system received several new functionalities and refinements including, making the 
+                                transition from dilated time based on the Player's prompted actions, and adding the ability for forced Mana Gain and Stance Swapping to align with the intended game 
+                                mechanic lesson.
+                            </p>
+
+                            <div class="work-skills">
+                                <span class="work-skill-tag">Unreal Engine</span>
+                                <span class="work-skill-tag">Blueprints</span>
+                                <span class="work-skill-tag">Game Design</span>
+                                <span class="work-skill-tag">User Experience</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills Section -->
+            <div class="skills-container">
+                <h3>Skills</h3>
+                <div class="skills-list">
+                    <span class="skill-tag">Unreal Engine</span>
+                    <span class="skill-tag">C++</span>
+                    <span class="skill-tag">Unreal Blueprints</span>
+                    <span class="skill-tag">Subversion</span>
+                    <span class="skill-tag">Jira</span>
+                    <span class="skill-tag">Team Coordination</span>
+                    <span class="skill-tag">Agile Methodologies</span>
+                    <span class="skill-tag">Learning Agility</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Jake Baranowski. All rights reserved.</p>
+        <ul>
+            <li> <a href="https://www.linkedin.com/in/jake-baranowski/" target="_blank"> <img class="socials-logo"
+                        src="PhotosAndReels\Link Icons\Linkedin_Logo.png" alt="Linkedin Profile"> </a> </li>
+            <li> <a href="https://github.com/Jakebarano" target="_blank"> <img class="socials-logo"
+                        src="PhotosAndReels\Link Icons\Github_logo.png" alt="Github Profile"></a></li>
+            <li> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jjb1234@nohonetworks.com"
+                    target="_blank"><img class="socials-logo" src="PhotosAndReels\Link Icons\Gmail_Logo.png"
+                        alt="Gmail Link"></a></li>
+        </ul>
+    </footer>
+</body>
+</html>
